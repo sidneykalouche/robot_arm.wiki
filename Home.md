@@ -1,4 +1,4 @@
-# V1_Robot_Arm
+# V1_Robot_Arm Assembly
 ## Mechanical Assembly ⚙️ 🦾
 ### Version 2: February 4th, 2022
 
